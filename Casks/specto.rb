@@ -1,6 +1,6 @@
 cask "specto" do
-  version "1.4.0"
-  sha256 "c672bda376a3abe367af65e8cdc57978567c098bcac1b53c2ff38890eddc9a47"
+  version "1.5.0"
+  sha256 "a5480d3793beafb5d2622cd2cff4eac665f689a42df222e9f3ebe0e3f69c32e8"
 
   url "https://github.com/czubaker/Specto/releases/download/#{version}/Specto-#{version}.dmg"
   name "Specto"
